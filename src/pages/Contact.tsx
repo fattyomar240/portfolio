@@ -1,6 +1,7 @@
 import { useForm, ValidationError } from "@formspree/react";
 import { Link } from "react-router-dom";
 import {
+  Music2,
   Mail,
   Github,
   Linkedin,
@@ -10,39 +11,47 @@ import {
   CheckCircle,
   AlertCircle,
   Loader2,
+  MessageSquare,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
-const CONTACT_EMAIL = "fattyomar240@gmail.com";
+// const CONTACT_EMAIL = "fattyomar240@gmail.com";
 
 const SOCIALS = [
   {
-    icon: Mail,
-    label: "Email",
-    value: CONTACT_EMAIL,
-    href: `mailto:${CONTACT_EMAIL}`,
-    external: false,
+    icon: Music2,
+    label: "Tiktok",
+    value: "omar240",
+    href: "https://www.tiktok.com/@al.faruq.rek.la?lang=en",
+    external: true,
   },
   {
     icon: Github,
     label: "GitHub",
-    value: "@yourusername",
+    value: "omar240",
     href: "https://github.com",
     external: true,
   },
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "Your Name",
+    value: "omar240",
     href: "https://linkedin.com",
+    external: true,
+  },
+  {
+    icon: MessageSquare,
+    label: "WhatsApp",
+    value: "835871877",
+    href: "https://wa.me/835871877?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.",
     external: true,
   },
 ];
 
 const INFO_ITEMS = [
-  { icon: MapPin, label: "Location", value: "Your City, Country" },
+  { icon: MapPin, label: "Location", value: "Gunjur Sambuyang" },
   { icon: Clock, label: "Response Time", value: "Within 24 hours" },
-  { icon: Mail, label: "Email", value: CONTACT_EMAIL },
+  { icon: Mail, label: "Email", value: "fattyomar240@gmail.com" },
 ];
 
 export default function Contact() {
@@ -54,11 +63,13 @@ export default function Contact() {
 
         {/* Header */}
         <div className="reveal text-center mb-14">
-          <p className="text-accent-400 text-sm font-mono mb-3"> Contact</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <p className="inline-flex items-center rounded-full border border-accent-500/20 bg-accent-500/10 px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-accent-400 mb-5">
+            Contact
+          </p>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-4">
             Let's Work Together
           </h1>
-          <p className="text-ink-200 text-lg max-w-xl mx-auto">
+          <p className="text-ink-200 text-base sm:text-lg leading-relaxed max-w-xl mx-auto">
             Have a project in mind or just want to say hi? My inbox is always
             open. I'll get back to you within 24 hours.
           </p>
@@ -252,7 +263,7 @@ export default function Contact() {
                         )}
                       </button>
 
-                      <p className="text-ink-500 text-xs text-center">
+                      <p className="text-ink-300 text-xs text-center">
                         Your message goes directly to my inbox — no spam, no middleman.
                       </p>
                     </form>
