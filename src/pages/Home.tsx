@@ -54,6 +54,7 @@ const TECHNOLOGIES = [
   "Node.js",
   "Express",
   "MySQL",
+  "Python",
 ];
 
 const FEATURED_PROJECTS = [
