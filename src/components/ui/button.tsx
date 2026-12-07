@@ -11,10 +11,10 @@ const buttonVariants = cva(
         default:
           "bg-primary text-primary-foreground hover:bg-accent-400 hover:scale-[1.03]",
         outline:
-          "border border-border bg-transparent text-foreground hover:border-accent-400 hover:text-accent-400",
+          "border border-border bg-transparent text-foreground hover:border-accent-400 hover:text-accent-400 hover:shadow-md hover:shadow-accent-500/10",
         ghost: "hover:bg-secondary hover:text-foreground",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-ink-500",
+          "bg-secondary text-secondary-foreground hover:bg-ink-500 hover:shadow-md hover:shadow-ink-500/20",
         link: "text-accent-400 underline-offset-4 hover:underline",
       },
       size: {

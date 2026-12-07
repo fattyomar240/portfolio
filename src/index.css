@@ -37,6 +37,11 @@
     @apply bg-background text-foreground font-sans antialiased;
     -webkit-font-smoothing: antialiased;
   }
+  
+  :target {
+    scroll-margin-top: 100px;
+  }
+  
   ::selection {
     @apply bg-accent-500/30 text-white;
   }

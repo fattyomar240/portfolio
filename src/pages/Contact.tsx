@@ -108,7 +108,7 @@ export default function Contact() {
 
             {/* Socials */}
             <div className="space-y-3">
-              <p className="text-ink-300 text-sm font-medium pl-1">Find me on</p>
+                      <p className="text-ink-200 text-sm font-medium pl-1">Find me on</p>
               <div className="grid grid-cols-3 gap-3">
                 {SOCIALS.map((social) => {
                   const Icon = social.icon;
@@ -144,7 +144,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="text-white font-bold text-xl mb-2">Message Sent! 🎉</h4>
-                      <p className="text-ink-300 text-sm max-w-xs mx-auto">
+                      <p className="text-ink-200 text-sm max-w-xs mx-auto">
                         Thanks for reaching out! I've received your email and
                         will reply within 24 hours.
                       </p>
@@ -168,7 +168,7 @@ export default function Contact() {
                 ) : (
                   <>
                     <h3 className="text-white font-semibold text-lg mb-1">Send a message</h3>
-                    <p className="text-ink-300 text-sm mb-6">
+                    <p className="text-ink-200 text-sm mb-6">
                       Fill out the form and I'll get back to you soon.
                     </p>
 
@@ -263,7 +263,7 @@ export default function Contact() {
                         )}
                       </button>
 
-                      <p className="text-ink-300 text-xs text-center">
+                      <p className="text-ink-200 text-xs text-center">
                         Your message goes directly to my inbox — no spam, no middleman.
                       </p>
                     </form>

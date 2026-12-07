@@ -150,7 +150,7 @@ export default function Home() {
                       href={social.href}
                       target={social.href.startsWith("http") ? "_blank" : undefined}
                       rel="noopener noreferrer"
-                      className="w-11 h-11 flex items-center justify-center rounded-xl border border-ink-500 text-ink-300 hover:text-accent-400 hover:border-accent-500/40 hover:bg-accent-500/5 transition-all duration-300"
+                      className="w-11 h-11 flex items-center justify-center rounded-xl border border-ink-500 text-ink-200 hover:text-accent-400 hover:border-accent-500/40 hover:bg-accent-500/5 transition-all duration-300"
                       aria-label={social.label}
                     >
                       <Icon size={20} />
@@ -171,13 +171,13 @@ export default function Home() {
                   <span className="ml-3 text-xs text-ink-400 font-mono">portfolio.tsx</span>
                 </div>
                 <div className="p-5 font-mono text-[13px] leading-7">
-                  <p><span className="text-accent-400">const</span> <span className="text-white">developer</span> <span className="text-ink-300">=</span> {"{"}</p>
-                  <p className="pl-5"><span className="text-sky-300">name</span><span className="text-ink-300">:</span> <span className="text-green-300">"Omar Fatty"</span><span className="text-ink-300">,</span></p>
-                  <p className="pl-5"><span className="text-sky-300">role</span><span className="text-ink-300">:</span> <span className="text-green-300">"Web Developer"</span><span className="text-ink-300">,</span></p>
-                  <p className="pl-5"><span className="text-sky-300">passion</span><span className="text-ink-300">:</span> <span className="text-green-300">"Building the web"</span></p>
+                  <p><span className="text-accent-400">const</span> <span className="text-white">developer</span> <span className="text-ink-200">=</span> {"{"}</p>
+                  <p className="pl-5"><span className="text-sky-300">name</span><span className="text-ink-200">:</span> <span className="text-green-300">"Omar Fatty"</span><span className="text-ink-200">,</span></p>
+                  <p className="pl-5"><span className="text-sky-300">role</span><span className="text-ink-200">:</span> <span className="text-green-300">"Web Developer"</span><span className="text-ink-200">,</span></p>
+                  <p className="pl-5"><span className="text-sky-300">passion</span><span className="text-ink-200">:</span> <span className="text-green-300">"Building the web"</span></p>
                   <p>{"}"};</p>
-                  <p className="mt-2 text-ink-400">// Turning ideas into experiences</p>
-                  <p><span className="text-purple-300">developer</span><span className="text-ink-300">.</span><span className="text-sky-300">create</span><span className="text-ink-300">();</span></p>
+                  <p className="mt-2 text-ink-300">// Turning ideas into experiences</p>
+                  <p><span className="text-purple-300">developer</span><span className="text-ink-200">.</span><span className="text-sky-300">create</span><span className="text-ink-200">();</span></p>
                 </div>
               </div>
 
@@ -209,7 +209,7 @@ export default function Home() {
       </section>
 
       {/* ───── Stats Strip ───── */}
-      <section className="border-y border-ink-600/50 bg-ink-800/20 py-10 px-6">
+      <section className="border-y border-ink-600/50 bg-ink-800/20 py-12 md:py-16 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {STATS.map((stat, i) => (
             <div
@@ -227,7 +227,7 @@ export default function Home() {
       </section>
 
       {/* ───── Technologies ───── */}
-      <section className="py-12 px-6 border-b border-ink-700/50">
+      <section className="py-16 md:py-20 px-6 border-b border-ink-700/50">
         <div className="max-w-6xl mx-auto text-center reveal">
           <p className="text-accent-400 text-xs font-mono mb-5 uppercase tracking-[0.18em]">
             Technologies I Work With
@@ -320,7 +320,7 @@ export default function Home() {
             {FEATURED_PROJECTS.map((project, i) => (
               <Card
                 key={project.title}
-                className="reveal group overflow-hidden hover:border-accent-500/30 transition-all duration-400"
+                className="reveal group overflow-hidden hover:border-accent-500/30 hover:-translate-y-1 transition-all duration-400"
                 style={{ transitionDelay: `${i * 120}ms` }}
               >
                 <a

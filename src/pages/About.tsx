@@ -149,7 +149,7 @@ export default function About() {
                       className="flex items-center justify-between gap-4 py-4 border-b border-ink-600/50 last:border-0 last:pb-0 first:pt-0"
                       style={{ transitionDelay: `${i * 60}ms` }}
                     >
-                      <span className="text-ink-300 text-sm font-medium flex items-center gap-2">
+                      <span className="text-ink-200 text-sm font-medium flex items-center gap-2">
                         {Icon && <Icon size={14} />}
                         {fact.label}
                       </span>
@@ -197,7 +197,7 @@ export default function About() {
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">
               From first steps to what’s next
             </h2>
-            <p className="text-ink-300">
+            <p className="text-ink-200">
               A snapshot of my growth as a developer, from 2025 to today.
             </p>
           </div>
