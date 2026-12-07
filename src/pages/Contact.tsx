@@ -43,7 +43,7 @@ const SOCIALS = [
     icon: MessageSquare,
     label: "WhatsApp",
     value: "835871877",
-    href: "https://wa.me/835871877?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.",
+    href: "https://wa.me/220835871877?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.",
     external: true,
   },
 ];
