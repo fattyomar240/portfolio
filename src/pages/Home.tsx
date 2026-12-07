@@ -82,7 +82,7 @@ export default function Home() {
       {/* ───── Hero ───── */}
       <section className="relative min-h-screen flex items-center overflow-hidden">
         {/* Background */}
-        <div className="absolute inset-0 bg-grid pointer-events-none" />
+        <div className="absolute inset-0 bg-grid animate-grid-move pointer-events-none" />
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-accent-500/8 rounded-full blur-[140px]" />
           <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-accent-600/6 rounded-full blur-[120px]" />

@@ -72,6 +72,7 @@ export default {
         "fade-in": "fadeIn 0.7s ease-out forwards",
         "slide-down": "slideDown 0.3s ease-out forwards",
         float: "float 3s ease-in-out infinite",
+        "grid-move": "gridMove 20s linear infinite",
       },
       keyframes: {
         fadeUp: {
@@ -89,6 +90,10 @@ export default {
         float: {
           "0%, 100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-8px)" },
+        },
+        gridMove: {
+          "0%": { backgroundPosition: "0 0" },
+          "100%": { backgroundPosition: "80px 80px" },
         },
       },
     },
