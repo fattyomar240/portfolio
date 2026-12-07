@@ -2,16 +2,16 @@ import { ArrowUp } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const SOCIAL_LINKS = [
-  { label: "GitHub", href: "https://github.com" },
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "Email", href: "mailto:fattyomar240@gmail.com" },
+  { label: "GitHub", href: "https://github.com/fattyomar240" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/omar-fatty-4a51493b8/" },
+  { label: "Tiktok", href: "https://www.tiktok.com/@al.faruq.rek.la?lang=en" },
 ];
 
 export default function Footer() {
   const scrollTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   return (
-    <footer className="border-t border-ink-600/30 py-10 px-6 bg-ink-900/50">
+    <footer className="border-t border-ink-600/50 py-10 px-6 bg-ink-900/50">
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex flex-col items-center md:items-start gap-2">

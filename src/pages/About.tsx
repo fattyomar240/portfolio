@@ -30,30 +30,25 @@ const SKILL_GROUPS = [
   },
   {
     category: "Design & Tools",
-    items: ["Figma", "Tailwind CSS", "Git", "Docker", "Supabase"],
+    items: ["Figma", "Tailwind CSS", "Git"],
   },
 ];
 
+// Edit these entries to keep your timeline up to date.
 const JOURNEY = [
   {
-    year: "2019",
-    title: "Started Coding Journey",
-    description: "Dived into web development with HTML, CSS, and JavaScript. Built my first projects and fell in love with creating for the web.",
+    year: "2025",
+    title: "Started my web development journey",
+    description:
+      "Turned my curiosity about how websites work into hands-on learning and built a foundation in the core web technologies.",
+    skills: ["HTML", "CSS", "JavaScript"],
   },
   {
-    year: "2021",
-    title: "First Professional Role",
-    description: "Joined a startup as a frontend developer. Shipped features used by thousands, learned the value of clean code and good design.",
-  },
-  {
-    year: "2023",
-    title: "Going Independent",
-    description: "Started freelancing, working with clients across industries to build products from scratch — from concept to launch.",
-  },
-  {
-    year: "Now",
-    title: "Building & Sharing",
-    description: "Crafting polished web experiences, contributing to open source, and sharing what I learn with the community.",
+    year: "2026 — Now",
+    title: "Growing into a full-stack developer",
+    description:
+      "Exploring agentic software engineering while strengthening my frontend and backend skills, with the goal of becoming a well-rounded full-stack developer.",
+    skills: ["Frontend", "Backend", "Agentic Software Engineering"],
   },
 ];
 
@@ -62,12 +57,14 @@ export default function About() {
     <section className="min-h-screen pt-28 pb-20 px-6 page-enter">
       <div className="max-w-5xl mx-auto">
         {/* Header */}
-        <div className="reveal mb-14">
-          <p className="text-accent-400 text-sm font-mono mb-3"> About Me</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+        <div className="reveal mb-14 max-w-2xl">
+          <p className="inline-flex items-center rounded-full border border-accent-500/20 bg-accent-500/10 px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-accent-400 mb-5">
+            About me
+          </p>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-4">
             Who I Am
           </h1>
-          <p className="text-ink-200 text-lg max-w-xl">
+          <p className="text-ink-200 text-base sm:text-lg leading-relaxed max-w-xl">
             Developer, designer, and lifelong learner — turning ideas into
             thoughtful digital experiences.
           </p>
@@ -81,11 +78,12 @@ export default function About() {
               <div className="absolute -inset-1.5 rounded-2xl bg-gradient-to-br from-accent-500/15 to-accent-600/5 blur-md opacity-50 group-hover:opacity-80 transition-opacity duration-500" />
               <div className="relative w-full max-w-sm aspect-[4/3] rounded-2xl overflow-hidden border border-ink-600 group-hover:border-accent-500/30 transition-colors duration-500">
                 <img
-                  src="/images/header.jpg"
-                  alt="Omar Fatty, web developer"
-                  className="w-full h-full object-cover"
+                  src="/images/omar-profile.jpg"
+                  alt="Portrait of Omar Fatty"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink-900/50 to-transparent" />
               </div>
             </div>
 
@@ -171,10 +169,13 @@ export default function About() {
           <h2 className="text-2xl font-bold text-white mb-8">
             Skills &amp; Tools
           </h2>
-          <div className="grid md:grid-cols-3 gap-6">
+         <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
             {SKILL_GROUPS.map((group) => (
-              <div key={group.category}>
-                <p className="text-accent-400 text-xs font-mono mb-4 uppercase tracking-wider">
+             <div
+               key={group.category}
+               className="rounded-2xl border border-ink-600/60 bg-ink-800/30 p-5"
+             >
+               <p className="text-accent-400 text-xs font-mono mb-4 uppercase tracking-wider">
                   {group.category}
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -186,43 +187,63 @@ export default function About() {
                 </div>
               </div>
             ))}
-          </div>
+          </div> 
         </div>
 
         {/* Journey timeline */}
         <div className="reveal mb-16">
-          <h2 className="text-2xl font-bold text-white mb-2">My Journey</h2>
-          <p className="text-ink-300 mb-10">
-            A few milestones along the way.
-          </p>
-          <div className="relative">
-            {/* Vertical line */}
-            <div className="absolute left-4 top-2 bottom-2 w-px bg-ink-600/60" />
-            <div className="space-y-8">
-              {JOURNEY.map((item, i) => (
-                <div
-                  key={item.year}
-                  className="reveal relative pl-14"
-                  style={{ transitionDelay: `${i * 100}ms` }}
-                >
-                  {/* Dot */}
-                  <div className="absolute left-0 top-1 w-8 h-8 rounded-full bg-ink-700 border-2 border-accent-500/40 flex items-center justify-center">
-                    {i === JOURNEY.length - 1 ? (
-                      <Rocket size={14} className="text-accent-400" />
-                    ) : (
-                      <span className="w-2 h-2 rounded-full bg-accent-400" />
+          <div className="mb-9">
+            <p className="text-accent-400 text-sm font-mono mb-3">My Journey</p>
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">
+              From first steps to what’s next
+            </h2>
+            <p className="text-ink-300">
+              A snapshot of my growth as a developer, from 2025 to today.
+            </p>
+          </div>
+          <div className="relative space-y-6">
+            <div className="absolute left-4 top-5 bottom-5 w-px bg-gradient-to-b from-accent-500/60 via-ink-600 to-accent-500/20" />
+            {JOURNEY.map((item, i) => (
+              <article
+                key={item.year}
+                className="reveal relative pl-14"
+                style={{ transitionDelay: `${i * 100}ms` }}
+              >
+                <div className="absolute left-0 top-5 z-10 w-8 h-8 rounded-full bg-ink-800 border border-accent-500/50 flex items-center justify-center shadow-[0_0_18px_rgba(16,185,129,0.12)]">
+                  {i === JOURNEY.length - 1 ? (
+                    <Rocket size={14} className="text-accent-400" />
+                  ) : (
+                    <span className="w-2 h-2 rounded-full bg-accent-400" />
+                  )}
+                </div>
+                <div className="rounded-2xl border border-ink-600/60 bg-ink-800/40 p-5 sm:p-6 hover:border-accent-500/30 transition-colors duration-300">
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <span className="inline-flex items-center rounded-full border border-accent-500/20 bg-accent-500/10 px-3 py-1 text-xs font-mono text-accent-400">
+                      {item.year}
+                    </span>
+                    {i === JOURNEY.length - 1 && (
+                      <span className="inline-flex items-center gap-2 text-xs text-ink-300">
+                        <span className="w-2 h-2 rounded-full bg-accent-400 animate-pulse" />
+                        In progress
+                      </span>
                     )}
                   </div>
-                  <p className="text-accent-400 text-xs font-mono mb-1">
-                    {item.year}
-                  </p>
-                  <h3 className="text-white font-semibold mb-1">{item.title}</h3>
-                  <p className="text-ink-200 text-[15px] leading-relaxed">
+                  <h3 className="text-lg font-semibold text-white mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-ink-200 text-[15px] leading-relaxed mb-5">
                     {item.description}
                   </p>
+                  <div className="flex flex-wrap gap-2">
+                    {item.skills.map((skill) => (
+                      <Badge key={skill} variant="secondary" className="text-xs">
+                        {skill}
+                      </Badge>
+                    ))}
+                  </div>
                 </div>
-              ))}
-            </div>
+              </article>
+            ))}
           </div>
         </div>
 

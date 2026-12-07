@@ -54,17 +54,36 @@
     color-scheme: light;
     --background: 220 25% 97%;
     --foreground: 240 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+    --primary: 160 84% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 94%;
+    --secondary-foreground: 240 10% 10%;
+    --muted: 220 14% 94%;
+    --muted-foreground: 240 5% 38%;
+    --accent: 160 84% 30%;
+    --accent-foreground: 0 0% 100%;
+    --border: 220 13% 87%;
+    --input: 220 13% 87%;
+    --ring: 160 84% 30%;
   }
 
   .light-theme body,
   .light-theme .bg-ink-900,
+  .light-theme .bg-ink-900\/35,
+  .light-theme .bg-ink-900\/50,
   .light-theme .bg-ink-900\/80,
+  .light-theme .bg-ink-900\/90,
   .light-theme .bg-ink-900\/95 {
     background-color: #f7f7fb !important;
   }
 
   .light-theme .bg-ink-800,
   .light-theme .bg-ink-800\/30,
+  .light-theme .bg-ink-800\/40,
   .light-theme .bg-ink-800\/50,
   .light-theme .bg-ink-800\/95 {
     background-color: #ffffff !important;
@@ -98,21 +117,27 @@
   .light-theme .border-ink-600,
   .light-theme .border-ink-600\/30,
   .light-theme .border-ink-600\/40,
+  .light-theme .border-ink-600\/60,
   .light-theme .border-ink-600\/50,
-  .light-theme .border-ink-700\/50 {
+  .light-theme .border-ink-700\/50,
+  .light-theme .border-ink-500 {
     border-color: #e4e4e7 !important;
   }
 
   .light-theme body,
   .light-theme #root,
   .light-theme .bg-ink-900,
+  .light-theme .bg-ink-900\/35,
+  .light-theme .bg-ink-900\/50,
   .light-theme .bg-ink-900\/80,
+  .light-theme .bg-ink-900\/90,
   .light-theme .bg-ink-900\/95 {
     background-color: #f7f7fb !important;
   }
 
   .light-theme .bg-ink-800,
   .light-theme .bg-ink-800\/30,
+  .light-theme .bg-ink-800\/40,
   .light-theme .bg-ink-800\/50,
   .light-theme .bg-ink-800\/95 {
     background-color: #ffffff !important;
@@ -121,6 +146,14 @@
   .light-theme .bg-ink-700,
   .light-theme .bg-ink-700\/50 {
     background-color: #f0eff7 !important;
+  }
+
+  .light-theme .bg-accent-500 {
+    background-color: #047857 !important;
+  }
+
+  .light-theme .hover\:bg-accent-400:hover {
+    background-color: #059669 !important;
   }
 
   .light-theme input,
@@ -132,11 +165,18 @@
 
   .light-theme input::placeholder,
   .light-theme textarea::placeholder {
-    color: #a1a1aa !important;
+    color: #71717a !important;
   }
 
   .light-theme .text-gradient-muted {
     background: linear-gradient(180deg, #27272a 0%, #71717a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .light-theme .text-gradient {
+    background: linear-gradient(135deg, #047857 0%, #059669 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -148,6 +188,30 @@
   .light-theme h3,
   .light-theme h4 {
     color: #18181b !important;
+  }
+
+  .light-theme .text-accent-300,
+  .light-theme .text-accent-400,
+  .light-theme .text-accent-500,
+  .light-theme .text-accent-600 {
+    color: #047857 !important;
+  }
+
+  .light-theme .text-sky-300 {
+    color: #0369a1 !important;
+  }
+
+  .light-theme .text-green-300 {
+    color: #15803d !important;
+  }
+
+  .light-theme .text-purple-300 {
+    color: #7e22ce !important;
+  }
+
+  .light-theme .text-red-300,
+  .light-theme .text-red-400 {
+    color: #b91c1c !important;
   }
 
   .light-theme .text-ink-50 {
@@ -170,6 +234,19 @@
 
   .light-theme .bg-dots {
     background-image: radial-gradient(rgba(16, 185, 129, 0.12) 1px, transparent 1px);
+  }
+
+  .light-theme .hero-fade {
+    background-image: linear-gradient(
+      to bottom,
+      rgba(247, 247, 251, 0.4),
+      transparent 60%,
+      #f7f7fb
+    );
+  }
+
+  .light-theme .home-cta {
+    background-image: linear-gradient(135deg, #ffffff 0%, #f0eff7 100%);
   }
 
   .text-gradient-muted {
@@ -212,6 +289,24 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #3a3a44;
+}
+
+.light-theme ::-webkit-scrollbar-track {
+  background: #f4f4f5;
+}
+.light-theme ::-webkit-scrollbar-thumb {
+  background: #a1a1aa;
+}
+.light-theme ::-webkit-scrollbar-thumb:hover {
+  background: #71717a;
+}
+
+:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 3px;
+}
+.light-theme :focus-visible {
+  outline-color: #047857;
 }
 
 /* Reveal-on-scroll */

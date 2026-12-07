@@ -5,8 +5,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import third from "../images/third.png";
+import one from "../images/one.png";
 import fouth from "../images/fouth.png";
+// import fiveth from "../images/fiveth.png";
+ import two from "../images/two.png";
+import seventh from "../images/seventh.png";
 
 interface Project {
   title: string;
@@ -44,70 +47,49 @@ const PROJECTS: Project[] = [
   //   featured: true,
   // },
   {
-    title: "Task Manager App",
+    title: "Fatty's kunda Shop System",
     description:
-      "A drag-and-drop task management tool with boards, labels, and real-time collaboration. Minimal and fast.",
-    image:third,
-    tags: ["React", "DnD", "WebSocket"],
+      "A shop sign-in screen with a user selector, PIN entry, and a show-or-hide control for the PIN.",
+    image: seventh,
+    tags: ["React", "Tailwind CSS", "Typescript"],
     category: "web",
-    demoUrl: "https://example.com",
+    demoUrl: "https://fattykundashopsystem.vercel.app/",
+   codeUrl: "https://github.com",
+  },
+  {
+   title: "Kambai Electrical Consultancy",
+     description:
+       "A professional website for Kambai Electrical Consultancy showcasing electrical installation, pole works, overhead cable services, street lighting, and infrastructure solutions.",
+     image: two,
+     tags: ["React", "Tailwind CSS", "TypeScript"],
+     category: "design",
+     demoUrl: "https://kec-r43o.vercel.app/",
+     codeUrl: "https://github.com",
+   },
+  {
+    title: "Smart Calculator",
+    description:
+      "A smart calculator interface with standard, scientific, and converter modes, a clear display, and dedicated memory controls.",
+    image:one,
+    tags: ["HTML", "css", "JavaScript"],
+    category: "web",
+    demoUrl: "https://fattyomar240.github.io/smart-calculator/",
     codeUrl: "https://github.com",
   },
   {
-    title: "Developer Portfolio",
+    title: "Shopfloor Sales Dashboard",
     description:
-      "A sleek, animated portfolio template with multi-page routing, smooth transitions, and a contact form.",
+      "A sales dashboard summarizing total revenue, average sale, and the best-selling product, with revenue rankings by shop and a fixture selector.",
     image:
     fouth,
-    tags: ["React", "Router", "Tailwind"],
-    category: "design",
-    demoUrl: "https://example.com",
-    codeUrl: "https://github.com",
-  },
-  {
-    title: "Code Editor UI",
-    description:
-      "A browser-based code editor with syntax highlighting, split panes, and a customizable theme system.",
-    image:
-      "https://images.pexels.com/photos/3888149/pexels-photo-3888149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    tags: ["React", "Monaco", "CSS"],
+    tags: ["React", "TypeScript", "Tailwind CSS"],
     category: "web",
-    demoUrl: "https://example.com",
+    demoUrl: "https://fattyomar240.github.io/sales-report/",
     codeUrl: "https://github.com",
   },
-  {
-    title: "Debug Toolkit",
-    description:
-      "A debugging and profiling tool for web apps, featuring network inspection and performance timelines.",
-    image:
-      "https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    tags: ["TypeScript", "DevTools", "UI"],
-    category: "design",
-    demoUrl: "https://example.com",
-    codeUrl: "https://github.com",
-  },
-  {
-    title: "Debug Toolkit",
-    description:
-      "A debugging and profiling tool for web apps, featuring network inspection and performance timelines.",
-    image:
-      "https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    tags: ["TypeScript", "DevTools", "UI"],
-    category: "design",
-    demoUrl: "https://example.com",
-    codeUrl: "https://github.com",
-  },
-  {
-    title: "Debug Toolkit",
-    description:
-      "A debugging and profiling tool for web apps, featuring network inspection and performance timelines.",
-    image:
-      "https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    tags: ["TypeScript", "DevTools", "UI"],
-    category: "design",
-    demoUrl: "https://example.com",
-    codeUrl: "https://github.com",
-  },
+
+  
+
 ];
 
 const FILTERS = [
@@ -126,16 +108,16 @@ export default function Projects() {
 
   return (
     <section className="min-h-screen pt-28 pb-20 px-6 page-enter">
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         {/* Header */}
-        <div className="reveal mb-10">
-          <p className="text-accent-400 text-sm font-mono mb-3">
-            03. Projects
+        <div className="reveal mb-10 max-w-2xl">
+          <p className="inline-flex items-center rounded-full border border-accent-500/20 bg-accent-500/10 px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-accent-400 mb-5">
+            Projects
           </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-4">
             Things I've Built
           </h1>
-          <p className="text-ink-200 text-lg max-w-xl">
+          <p className="text-ink-200 text-base sm:text-lg leading-relaxed max-w-xl">
             A selection of projects I've worked on — from web apps to design
             systems. Each one taught me something new.
           </p>
@@ -148,7 +130,7 @@ export default function Projects() {
               key={f.id}
               onClick={() => setFilter(f.id)}
               className={cn(
-                "px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200",
+                "px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400",
                 filter === f.id
                   ? "bg-accent-500/15 text-accent-400 border border-accent-500/30"
                   : "text-ink-200 hover:text-white border border-ink-600 hover:border-ink-500"
@@ -160,8 +142,8 @@ export default function Projects() {
         </div>
 
         {/* Featured projects */}
-        {filter === "all" && (
-          <div className="grid md:grid-cols-3  gap-6 mb-8">
+        {filter === "all" && PROJECTS.some((project) => project.featured) && (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
             {PROJECTS.filter((p) => p.featured).map((project, i) => (
               <ProjectCardLarge key={project.title} project={project} index={i} />
             ))}
@@ -169,7 +151,7 @@ export default function Projects() {
         )}
 
         {/* All other projects */}
-        <div className="grid sm:grid-cols-3  gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {(filter === "all"
             ? PROJECTS.filter((p) => !p.featured)
             : filtered

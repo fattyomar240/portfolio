@@ -1,8 +1,7 @@
-import { useState, useEffect } from "react";
+ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/images/logo.png";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -42,21 +41,16 @@ export default function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-ink-900/80 backdrop-blur-xl border-b border-ink-600/40 h-14"
-          : "bg-transparent h-16"
+          ? "bg-ink-900/90 backdrop-blur-xl border-b border-ink-600/50 shadow-lg shadow-black/5 h-16"
+          : "bg-ink-900/35 backdrop-blur-md h-16"
       )}
     >
       <nav className="max-w-6xl mx-auto px-6 h-full flex items-center justify-between">
         <Link
           to="/"
-          className="group flex items-center gap-2 text-base font-bold tracking-tight text-white"
+          className="text-2xl font-bold tracking-tight text-white transition-colors hover:text-accent-400"
         >
-          <span className="w-8 h-8 rounded-lg bg-accent-500/10 border border-accent-500/20 flex items-center justify-center text-accent-400 text-sm group-hover:bg-accent-500/20 transition-all duration-300">
-            <img src={logo} alt="Logo" className="w-8 h-8 rounded-lg" />
-          </span>
-          <span className="group-hover:text-accent-400 transition-colors text-3xl capitalize">
-            Omar<span className="text-accent-500">.</span>
-          </span>
+          Omar<span className="text-accent-500">.</span>
         </Link>
 
         {/* Desktop */}

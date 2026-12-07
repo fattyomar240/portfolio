@@ -51,23 +51,26 @@ const TECHNOLOGIES = [
   "Tailwind CSS",
   "Vite",
   "Git",
+  "Node.js",
+  "Express",
+  "MySQL",
 ];
 
 const FEATURED_PROJECTS = [
   {
-    title: "Analytics Dashboard",
+    title: "Open Academy",
     description:
       "Real-time analytics platform with interactive charts and customizable widgets.",
     image: analyticsDashboardImage,
-    tags: ["React", "TypeScript", "Charts"],
+    tags: ["React", "TypeScript", "Tailwind CSS"],
     demoUrl: "https://openacademy-pi.vercel.app/",
   },
   {
-    title: "E-Commerce Store",
+    title: "Chop Chop",
     description:
       "Full-featured online store with cart, checkout, and conversion-focused design.",
     image: secondimage,
-    tags: ["Next.js", "Stripe", "Supabase"],
+    tags: ["React", "TypeScript", "Tailwind CSS"],
     demoUrl: "https://chop-chop-smoky.vercel.app/",
   },
 ];
@@ -84,10 +87,10 @@ export default function Home() {
           <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-accent-600/6 rounded-full blur-[120px]" />
         </div>
         {/* Fade to background at edges */}
-        <div className="absolute inset-0 bg-gradient-to-b from-ink-900/40 via-transparent to-ink-900 pointer-events-none" />
+        <div className="hero-fade absolute inset-0 bg-gradient-to-b from-ink-900/40 via-transparent to-ink-900 pointer-events-none" />
 
-        <div className="relative z-10 max-w-5xl mx-auto px-6 w-full pt-20 pb-16">
-          <div className="grid md:grid-cols-[minmax(0,1fr)_22rem] gap-12 items-center">
+        <div className="relative z-10 max-w-6xl mx-auto px-6 w-full pt-24 pb-20">
+          <div className="grid md:grid-cols-[minmax(0,1fr)_22rem] gap-12 lg:gap-16 items-center">
             {/* Left: Text */}
             <div className="text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent-500/10 border border-accent-500/20 text-accent-400 text-xs font-medium mb-6 animate-fade-in">
@@ -96,10 +99,10 @@ export default function Home() {
               </div>
 
               <p className="text-accent-400 text-sm font-mono mb-4 animate-fade-in">
-                Hi, my name is
+                Hello, I’m
               </p>
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white mb-3 animate-fade-up">
-                Omar fatty
+                Omar Fatty
               </h1>
               <h2
                 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-gradient-muted mb-6 animate-fade-up"
@@ -108,7 +111,7 @@ export default function Home() {
                 I build things for the web.
               </h2>
               <p
-                className="max-w-md mx-auto md:mx-0 text-lg text-ink-200 leading-relaxed mb-8 animate-fade-up"
+                className="max-w-lg mx-auto md:mx-0 text-lg text-ink-200 leading-relaxed mb-8 animate-fade-up"
                 style={{ animationDelay: "0.2s" }}
               >
                 A passionate developer and designer focused on crafting clean,
@@ -205,18 +208,18 @@ export default function Home() {
       </section>
 
       {/* ───── Stats Strip ───── */}
-      <section className="border-y border-ink-600/30 bg-ink-800/30 py-12 px-6">
-        <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
+      <section className="border-y border-ink-600/50 bg-ink-800/20 py-10 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {STATS.map((stat, i) => (
             <div
               key={stat.label}
-              className="reveal text-center"
+              className="reveal text-center rounded-2xl border border-ink-600/60 bg-ink-900/50 px-3 py-5 sm:py-6"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <p className="text-3xl md:text-4xl font-extrabold text-gradient">
+              <p className="text-3xl md:text-4xl font-extrabold text-gradient tracking-tight">
                 {stat.value}
               </p>
-              <p className="text-ink-300 text-sm mt-1 font-medium">{stat.label}</p>
+              <p className="text-ink-200 text-sm mt-2 font-medium">{stat.label}</p>
             </div>
           ))}
         </div>
@@ -224,8 +227,8 @@ export default function Home() {
 
       {/* ───── Technologies ───── */}
       <section className="py-12 px-6 border-b border-ink-700/50">
-        <div className="max-w-5xl mx-auto text-center reveal">
-          <p className="text-accent-400 text-xs font-mono mb-5 uppercase tracking-widest">
+        <div className="max-w-6xl mx-auto text-center reveal">
+          <p className="text-accent-400 text-xs font-mono mb-5 uppercase tracking-[0.18em]">
             Technologies I Work With
           </p>
           <div className="flex flex-wrap justify-center gap-3">
@@ -244,7 +247,7 @@ export default function Home() {
 
       {/* ───── Services Preview ───── */}
       <section className="py-24 px-6">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="reveal flex flex-col items-center text-center mb-14">
             <p className="text-accent-400 text-sm font-mono mb-3">What I Do</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3">
@@ -256,7 +259,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {PREVIEW_SERVICES.map((service, i) => {
               const Icon = service.icon;
               return (
@@ -294,7 +297,7 @@ export default function Home() {
 
       {/* ───── Featured Projects ───── */}
       <section className="py-24 px-6">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="reveal flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-12">
             <div>
               <p className="text-accent-400 text-sm font-mono mb-3">
@@ -329,7 +332,7 @@ export default function Home() {
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full  object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/20 to-transparent" />
                   <div className="absolute top-4 left-4">
@@ -364,8 +367,8 @@ export default function Home() {
 
       {/* ───── CTA Banner ───── */}
       <section className="px-6 pb-24">
-        <div className="max-w-5xl mx-auto">
-          <div className="reveal relative overflow-hidden rounded-3xl border border-ink-600 bg-gradient-to-br from-ink-800 to-ink-900 p-10 md:p-16 text-center">
+        <div className="max-w-6xl mx-auto">
+          <div className="home-cta reveal relative overflow-hidden rounded-3xl border border-ink-600 bg-gradient-to-br from-ink-800 to-ink-900 p-10 md:p-16 text-center">
             <div className="absolute inset-0 bg-dots opacity-40" />
             <div className="absolute top-0 right-0 w-64 h-64 bg-accent-500/8 rounded-full blur-[100px] -translate-y-1/3 translate-x-1/3" />
             <div className="relative z-10">
@@ -378,7 +381,7 @@ export default function Home() {
                 message away.
               </p>
               <Button asChild size="lg" className="glow-sm">
-                <Link to="/contact">
+                <Link to="/about">
                   Start a Conversation
                   <ArrowRight size={18} />
                 </Link>

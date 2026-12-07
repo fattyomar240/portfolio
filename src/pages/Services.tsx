@@ -83,14 +83,16 @@ const PROCESS = [
 export default function Services() {
   return (
     <section className="min-h-screen pt-28 pb-20 px-6 page-enter">
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         {/* Header */}
-        <div className="reveal mb-14">
-          <p className="text-accent-400 text-sm font-mono mb-3">02. Services</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+        <div className="reveal mb-14 max-w-2xl">
+          <p className="inline-flex items-center rounded-full border border-accent-500/20 bg-accent-500/10 px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-accent-400 mb-5">
+            Services
+          </p>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-4">
             What I Can Do For You
           </h1>
-          <p className="text-ink-200 text-lg max-w-lg">
+          <p className="text-ink-200 text-base sm:text-lg leading-relaxed max-w-lg">
             From concept to launch, I offer a full range of services to bring
             your digital product to life.
           </p>
@@ -103,7 +105,7 @@ export default function Services() {
             return (
               <Card
                 key={service.title}
-                className="reveal group hover:border-accent-500/30 hover:-translate-y-1 transition-all duration-400"
+                className="reveal group hover:border-accent-500/40 hover:-translate-y-1 hover:shadow-lg hover:shadow-accent-500/5 transition-all duration-300"
                 style={{ transitionDelay: `${i * 60}ms` }}
               >
                 <CardContent className="p-6">
@@ -120,7 +122,7 @@ export default function Services() {
                     {service.features.map((feature) => (
                       <li
                         key={feature}
-                        className="flex items-center gap-2 text-sm text-ink-300"
+                        className="flex items-center gap-2 text-sm text-ink-200"
                       >
                         <Check size={14} className="text-accent-400 flex-shrink-0" />
                         {feature}
@@ -137,7 +139,7 @@ export default function Services() {
         <div className="reveal mb-16">
           <div className="text-center mb-12">
             <p className="text-accent-400 text-sm font-mono mb-3">How It Works</p>
-            <h2 className="text-3xl font-bold text-white">My Process</h2>
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">My Process</h2>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -147,8 +149,8 @@ export default function Services() {
                 className="reveal relative"
                 style={{ transitionDelay: `${i * 80}ms` }}
               >
-                <div className="bg-ink-800/50 border border-ink-600/40 rounded-2xl p-6 h-full hover:border-accent-500/20 transition-colors duration-300">
-                  <p className="text-4xl font-extrabold text-ink-600 mb-3">
+                <div className="bg-ink-800/50 border border-ink-600/60 rounded-2xl p-6 h-full hover:border-accent-500/30 transition-colors duration-300">
+                  <p className="text-4xl font-extrabold text-accent-400 mb-3">
                     {phase.step}
                   </p>
                   <h3 className="text-white font-semibold mb-2">{phase.title}</h3>
@@ -157,7 +159,7 @@ export default function Services() {
                   </p>
                 </div>
                 {i < PROCESS.length - 1 && (
-                  <div className="hidden lg:block absolute top-1/2 -right-2 text-ink-600 z-10">
+                  <div className="hidden lg:block absolute top-1/2 -right-2 text-ink-300 z-10">
                     <ArrowRight size={16} />
                   </div>
                 )}
