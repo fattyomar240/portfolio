@@ -36,7 +36,7 @@ const SOCIALS = [
     icon: Linkedin,
     label: "LinkedIn",
     value: "omar240",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/omar-fatty-4a51493b8/",
     external: true,
   },
   {
