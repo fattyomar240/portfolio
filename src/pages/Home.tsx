@@ -10,6 +10,12 @@ import {
   Sparkles,
   Zap,
   ExternalLink,
+  Palette,
+  Terminal,
+  Wifi,
+  Server,
+  GitBranch,
+  Database,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -56,6 +62,22 @@ const TECHNOLOGIES = [
   "MySQL",
   "Python",
 ];
+
+const TECH_ICONS: Record<string, React.ElementType> = {
+  TypeScript: Code,
+  JavaScript: Code,
+  HTML5: Layout,
+  CSS3: Palette,
+  Python: Terminal,
+  React: Code,
+  "Tailwind CSS": Palette,
+  Vite: Terminal,
+  Git: GitBranch,
+  "Node.js": Server,
+  Express: Wifi,
+  MySQL: Database,
+  Github: Github,
+};
 
 const FEATURED_PROJECTS = [
   {
@@ -232,16 +254,25 @@ export default function Home() {
           <p className="text-accent-400 text-xs font-mono mb-5 uppercase tracking-[0.18em]">
             Technologies I Work With
           </p>
-          <div className="flex flex-wrap justify-center gap-3">
-            {TECHNOLOGIES.map((technology) => (
-              <Badge
-                key={technology}
-                variant="secondary"
-                className="px-4 py-2 text-sm"
-              >
-                {technology}
-              </Badge>
-            ))}
+          <div className="grid sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
+            {TECHNOLOGIES.map((technology) => {
+              const Icon = TECH_ICONS[technology] || Code;
+              return (
+                <div key={technology} className="group">
+                  <div
+                    className="flex flex-col items-center justify-center h-14 rounded-xl border border-ink-600/60 bg-ink-800/30 transition-all duration-300 group-hover:border-accent-500/50 group-hover:bg-accent-500/10 group-hover:-translate-y-1 group-hover:shadow-[0_0_20px_rgba(16,185,129,0.15)]"
+                  >
+                    <Icon
+                      size={18}
+                      className="text-accent-400 transition-transform duration-300 group-hover:scale-110"
+                    />
+                    <span className="mt-1 text-[10px] font-mono text-ink-200/70 group-hover:text-accent-400 transition-colors duration-300">
+                      {technology}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
